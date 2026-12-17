@@ -10,13 +10,16 @@ Bounty: https://make.fun/bounty/u-namduong-dev1809-the-one-reply-that-ends-any-g
 
 ## Why this one
 
-Most entries just drop a joke and hope. This one actually ends the
-argument: a mock-official ruling where nobody loses face ("everyone's
-right"), the blame is redirected onto a shared enemy (whoever renamed
-the chat — a crime every group chat has lived), the penalty is snacks,
-and the only appeal channel left open is a popcorn reaction. The fight
-has nowhere to go except the react button, which is exactly how group
-chats die laughing. Twenty-three words, zero filler.
+Most entries will drop a joke and hope the argument dies of laughter.
+This reply actually ends it, mechanically: a mock-official ruling in
+which nobody loses face ("everyone's right"), the blame redirected
+onto a shared enemy every group chat knows (whoever renamed it), a
+penalty everyone enjoys (that person buys snacks), and exactly one
+appeal channel left open — a popcorn reaction. The fight has nowhere
+to go except the react button, which is how heated group chats really
+end. No side is picked, no winner is named for someone to argue with,
+and the whole ruling lands in twenty-three words, 144 characters
+inside the 280-character gate.
 
 ## Running
 
@@ -24,6 +27,7 @@ chats die laughing. Twenty-three words, zero filler.
 python3 main.py
 ```
 
-Writes the entry to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output`),
-asserting it stays within the 280-character gate including the trailing
-newline and the judge's word cap. Python 3 standard library only.
+Writes the reply to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default
+`/output`), asserting the mock-official opening, the closing ruling,
+the 25-word judge cap and the 280-character gate including the
+trailing newline. Python 3 standard library only.
